@@ -19,10 +19,11 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('homepage.urls')),
+    path('', include('authentication.urls')),
     path('account/', include('account.urls')), 
-    path('register/', include('register.urls')),
-    path('login/', include('login.urls')),
+    #Taken out to avoid redirect issues for now
+    #path('register/', include('register.urls')),
+    #path('login/', include('login.urls')),
     path('stats/', include('stats.urls')),
     path('dashboard/', include('dashboard.urls')),
 ]

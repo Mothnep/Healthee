@@ -41,9 +41,8 @@ INSTALLED_APPS = [
     'account',
     'homepage',
     'dashboard',
-    'register',
-    'login',
     'stats',
+    'authentication',
 ]
 
 MIDDLEWARE = [

@@ -7,10 +7,3 @@ class AccountConfig(AppConfig):
 
  
 
-    
-    def ready(self):
-        """
-        Called when Django starts and the app is ready.
-        This is where we import signals to register them.
-         """
-        import account.signals
